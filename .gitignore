@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+*.db
+*.sqlite
+*.sqlite3
+keys/
+data/
+logs/
+output/
+backup_qr_feature/
+build/
+dist/
+*.spec
+.env
+.env
