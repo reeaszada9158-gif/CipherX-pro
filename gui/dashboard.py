@@ -138,6 +138,7 @@ class CipherXApp(ctk.CTk):
 
         navigation = [
             "Dashboard",
+            "Text Encryption",
             "Encrypt Files",
             "Decrypt Files",
             "Batch & Folder",
@@ -688,6 +689,15 @@ class CipherXApp(ctk.CTk):
     # ======================================
 
     def create_module_page(self, page):
+
+        # Direct text encryption
+        if page == "Text Encryption":
+
+            from gui.text_crypto_page import TextCryptoPage
+
+            screen = TextCryptoPage(self.content)
+            screen.pack(fill="both", expand=True, padx=32, pady=(10, 30))
+            return
 
         # Password Strength Checker
         if page == "Password Strength":
